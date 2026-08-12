@@ -1,0 +1,5 @@
+{
+  "fileViewers": [
+    { "match": "^Tasklist\\.md$", "viewer": ".repofront/tasklist-dashboard.html" }
+  ]
+}
