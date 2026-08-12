@@ -13,7 +13,7 @@ Progress for the current milestones. Open this file on Repofront to see it as a 
 ## M2: First release
 
 - [x] CLI packaging (npm) @mio
-- [x] `aurora validate` with schema errors @ken
+- [x] Schema validation with clear errors @ken
 - [ ] CI templates (GitHub Actions) @sora
 - [ ] Getting-started guide @mio
 - [ ] Landing page for the docs @sora
